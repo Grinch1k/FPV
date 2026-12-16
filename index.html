@@ -1,162 +1,103 @@
-/* Header */
-header {
-    background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
-    border-bottom: 3px solid #f59e0b;
-    padding: 60px 0 40px;
-    text-align: center;
-}
-header h1 {
-    font-size: 48px;
-    letter-spacing: 3px;
-    color: #f8fafc;
-    text-transform: uppercase;
-    margin-bottom: 10px;
-}
-header h1 span { color: #f59e0b; }
-header p {
-    font-size: 18px;
-    color: #94a3b8;
-    max-width: 700px;
-    margin: 0 auto;
-}
-.badge {
-    display: inline-block;
-    background: #f59e0b;
-    color: #0a0f1a;
-    padding: 6px 18px;
-    border-radius: 30px;
-    font-weight: bold;
-    font-size: 13px;
-    margin-top: 20px;
-    letter-spacing: 1px;
-}
-
-/* Sections */
-section { padding: 50px 0; }
-h2 {
-    font-size: 28px;
-    color: #f59e0b;
-    margin-bottom: 25px;
-    text-transform: uppercase;
-    letter-spacing: 2px;
-    border-left: 5px solid #f59e0b;
-    padding-left: 15px;
-}
-.text-block {
-    background: #1e293b;
-    border-radius: 12px;
-    padding: 30px;
-    border: 1px solid #334155;
-}
-.text-block p { margin-bottom: 15px; color: #cbd5e1; }
-.text-block p:last-child { margin-bottom: 0; }
-
-/* Stats */
-.stats {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-    gap: 20px;
-    margin-top: 30px;
-}
-.stat-card {
-    background: #1e293b;
-    border: 1px solid #334155;
-    border-radius: 12px;
-    padding: 25px;
-    text-align: center;
-}
-.stat-card .number {
-    font-size: 42px;
-    font-weight: bold;
-    color: #f59e0b;
-    display: block;
-}
-.stat-card .label {
-    font-size: 14px;
-    color: #94a3b8;
-    text-transform: uppercase;
-    letter-spacing: 1px;
-}
-
-/* Cards grid */
-.cards {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: 20px;
-}
-.card {
-    background: #1e293b;
-    border-radius: 12px;
-    padding: 25px;
-    border: 1px solid #334155;
-    transition: 0.3s;
-}
-.card:hover {
-    border-color: #f59e0b;
-    transform: translateY(-5px);
-}
-.card h3 {
-    color: #f8fafc;
-    font-size: 18px;
-    margin-bottom: 12px;
-}
-.card p { color: #94a3b8; font-size: 14px; }
-
-/* Achievements */
-.achievement-list {
-    list-style: none;
-    background: #1e293b;
-    border-radius: 12px;
-    padding: 25px;
-    border: 1px solid #334155;
-}
-.achievement-list li {
-    padding: 12px 0;
-    border-bottom: 1px solid #334155;
-    display: flex;
-    align-items: flex-start;
-    gap: 12px;
-    color: #cbd5e1;
-}
-.achievement-list li:last-child { border-bottom: none; }
-.achievement-list li::before {
-    content: "★";
-    color: #f59e0b;
-    font-size: 18px;
-    flex-shrink: 0;
-}
-
-/* Footer */
-footer {
-    background: #0f172a;
-    border-top: 1px solid #334155;
-    padding: 30px 0;
-    text-align: center;
-    color: #64748b;
-    font-size: 14px;
-}
-footer strong { color: #f59e0b; }
-
-@media (max-width: 600px) {
-    header h1 { font-size: 32px; }
-    h2 { font-size: 22px; }
-}
-    <div class="stats">
-        <div class="stat-card">
-            <span class="number">2023</span>
-            <span class="label">Рік заснування</span>
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Крила Карпат — FPV дрони з Коломиї</title>
+<style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Segoe UI', Tahoma, sans-serif; background: #0a0f1a; color: #e2e8f0; line-height: 1.7; }
+    .container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+    header { background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); border-bottom: 3px solid #f59e0b; padding: 60px 0 40px; text-align: center; }
+    header h1 { font-size: 48px; letter-spacing: 3px; color: #f8fafc; text-transform: uppercase; margin-bottom: 10px; }
+    header h1 span { color: #f59e0b; }
+    header p { font-size: 18px; color: #94a3b8; max-width: 700px; margin: 0 auto; }
+    .badge { display: inline-block; background: #f59e0b; color: #0a0f1a; padding: 6px 18px; border-radius: 30px; font-weight: bold; font-size: 13px; margin-top: 20px; letter-spacing: 1px; }
+    section { padding: 50px 0; }
+    h2 { font-size: 28px; color: #f59e0b; margin-bottom: 25px; text-transform: uppercase; letter-spacing: 2px; border-left: 5px solid #f59e0b; padding-left: 15px; }
+    .text-block { background: #1e293b; border-radius: 12px; padding: 30px; border: 1px solid #334155; }
+    .text-block p { margin-bottom: 15px; color: #cbd5e1; }
+    .text-block p:last-child { margin-bottom: 0; }
+    .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; margin-top: 30px; }
+    .stat-card { background: #1e293b; border: 1px solid #334155; border-radius: 12px; padding: 25px; text-align: center; }
+    .stat-card .number { font-size: 42px; font-weight: bold; color: #f59e0b; display: block; }
+    .stat-card .label { font-size: 14px; color: #94a3b8; text-transform: uppercase; letter-spacing: 1px; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+    .card { background: #1e293b; border-radius: 12px; padding: 25px; border: 1px solid #334155; transition: 0.3s; }
+    .card:hover { border-color: #f59e0b; transform: translateY(-5px); }
+    .card h3 { color: #f8fafc; font-size: 18px; margin-bottom: 12px; }
+    .card p { color: #94a3b8; font-size: 14px; }
+    .achievement-list { list-style: none; background: #1e293b; border-radius: 12px; padding: 25px; border: 1px solid #334155; }
+    .achievement-list li { padding: 12px 0; border-bottom: 1px solid #334155; display: flex; align-items: flex-start; gap: 12px; color: #cbd5e1; }
+    .achievement-list li:last-child { border-bottom: none; }
+    .achievement-list li::before { content: "★"; color: #f59e0b; font-size: 18px; flex-shrink: 0; }
+    footer { background: #0f172a; border-top: 1px solid #334155; padding: 30px 0; text-align: center; color: #64748b; font-size: 14px; }
+    footer strong { color: #f59e0b; }
+    @media (max-width: 600px) { header h1 { font-size: 32px; } h2 { font-size: 22px; } }
+</style>
+</head>
+<body>
+<header>
+    <div class="container">
+        <h1>Крила <span>Карпат</span></h1>
+        <p>Коломийська команда операторів FPV-дронів. Навчаємо, літаємо, перемагаємо.</p>
+        <div class="badge">FPV • ДРОН-РЕЙСИНГ • ТЕХНОЛОГІЧНИЙ СПОРТ</div>
+    </div>
+</header>
+<section>
+    <div class="container">
+        <h2>Про команду</h2>
+        <div class="text-block">
+            <p><strong>«Крила Карпат»</strong> — громадська організація та школа пілотування FPV-дронів із Коломиї на Івано-Франківщині. Історія команди розпочалася у 2023 році зі шкільного гуртка, а нині це вже відомий бренд, який представляє Прикарпаття на всеукраїнських та міжнародних змаганнях.</p>
+            <p>Команда об'єднує учнів різних шкіл Коломийської громади віком від 10 років. Більшість учасників — вихованці Коломийського ліцею №5 імені Тараса Шевченка, на базі якого почав розвиватися технологічний спорт серед школярів.</p>
+            <p>Наставники команди — <strong>Ігор Павлюк</strong> та <strong>Тарас Івасюк</strong>.
+                Вони не лише навчають дітей пілотувати FPV-дрони, а й допомагають опановувати інженерні навички: збирання, ремонт, налаштування та програмування безпілотників.</p>
         </div>
-        <div class="stat-card">
-            <span class="number">20+</span>
-            <span class="label">Юних пілотів</span>
-        </div>
-        <div class="stat-card">
-            <span class="number">3</span>
-            <span class="label">Роки підготовки</span>
-        </div>
-        <div class="stat-card">
-            <span class="number">11+</span>
-            <span class="label">Вік наймолодших</span>
+        <div class="stats">
+            <div class="stat-card"><span class="number">2023</span><span class="label">Рік заснування</span></div>
+            <div class="stat-card"><span class="number">20+</span><span class="label">Юних пілотів</span></div>
+            <div class="stat-card"><span class="number">3</span><span class="label">Роки підготовки</span></div>
+            <div class="stat-card"><span class="number">11+</span><span class="label">Вік наймолодших</span></div>
         </div>
     </div>
-</div>
+</section>
+<section>
+    <div class="container">
+        <h2>Чим займаються</h2>
+        <div class="cards">
+            <div class="card"><h3>🚁 Пілотування FPV</h3><p>Навчання керуванню дронами від симуляторів до реальних польотів. Спочатку — маленькі «вупіки», потім — п'ятидюймові та семидюймові дрони.</p></div>
+            <div class="card"><h3>🔧 Збирання та ремонт</h3><p>Діти вчаться самостійно збирати безпілотники, ремонтувати, налаштовувати та перепрошивати техніку.</p></div>
+            <div class="card"><h3>🏆 Змагання</h3><p>Команда регулярно бере участь у турнірах з дрон-рейсингу та технологічного спорту по всій Україні.</p></div>
+            <div class="card"><h3>🎓 Безкоштовне навчання</h3><p>Заняття для дітей віком 10–16 років є безкоштовними. Команда підтримується батьками, партнерами та міською радою.</p></div>
+        </div>
+    </div>
+</section>
+<section>
+    <div class="container">
+        <h2>Досягнення</h2>
+        <ul class="achievement-list">
+            <li><strong>2026:</strong> Перше місце на чемпіонаті України з технологічного спорту в дисципліні «Дрон-рейсинг» (командний залік, Львів).</li>
+            <li><strong>2024:</strong> Перемога на обласних змаганнях операторів дронів Drone Racing (Коломия) — два призових місця в командному заліку.</li>
+            <li><strong>2024:</strong> Призові місця на всеукраїнських змаганнях з авіамодельного спорту.</li>
+            <li><strong>2026:</strong> Учасники навчально-тренувальних зборів збірної України з технологічного спорту.</li>
+            <li><strong>2026:</strong> Учасники обласного турніру Drone Racing у Королівці (17 команд, 51 пілот).</li>
+        </ul>
+    </div>
+</section>
+<section>
+    <div class="container">
+        <h2>Як долучитися</h2>
+        <div class="text-block">
+            <p>Команда запрошує нових учасників — дітей та підлітків, які цікавляться дронами, технологіями та польотами. Заняття безкоштовні.</p>
+            <p>Основна частина навчання проходить на симуляторах, але юні пілоти регулярно виїжджають на практичні тренування.</p>
+            <p><strong>Локація:</strong> Коломия, Івано-Франківська область.<br><strong>Платформа:</strong> Коломийський ліцей №5 імені Тараса Шевченка.<br><strong>Наставники:</strong> Ігор Павлюк, Тарас Івасюк.</p>
+        </div>
+    </div>
+</section>
+<footer>
+    <div class="container">
+        <p>© 2026 <strong>Крила Карпат</strong> — Коломия. FPV-дрони, дрон-рейсинг, технологічний спорт.</p>
+    </div>
+</footer>
+</body>
+</html>
